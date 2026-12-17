@@ -1,0 +1,275 @@
+* { margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+    scroll-behavior: smooth;}
+body { width: 1440px;
+    margin: 0 auto;
+    font-family: 'Courier Prime', monospace;
+    color: #3B3737;
+    background: #fff;}
+header { width: 1440px;
+    height: 60px;
+    background: #E5C7C3;
+    margin: 0 auto;
+    z-index: 10;}
+nav { width: 1440px;
+    height: 60px;}
+nav ul {width: 1440px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;}
+nav ul a {color: #3B3737;
+    transition: .3s;}
+nav ul a li {font-family: 'Courier Prime', monospace;
+    font-size: 20px;
+    font-weight: 400;}
+nav ul a:hover li {color: #A74000;}
+nav ul li.bar {color: #3B3737;}
+.cont0 {width: 1440px;
+    height: 1024px;
+    position: relative;
+    overflow: hidden;
+    background: #fff;}
+.cont0 .wrap {width: 1440px;
+    height: 1024px;
+    position: relative;}
+.cont0 .wrap ul li img {position: absolute;
+    left: 0;
+    top: 0;
+    width: 1440px;
+    height: 1024px;
+   z-index: 0;}
+.cont0 .tit01 {position: absolute;
+    left: 1200px;
+    top: 471px;
+    width: 667px;
+    height: 23px;
+    font-family: 'Courier prime', monospace;
+    font-size: 20px;
+    line-height: 1.15;
+    color: #7B5B53;
+    z-index: 1;}
+.cont0 .tit02 { position: absolute;
+    left: 890px;
+    top: 494px;
+    width: 667px;
+    height: 23px;
+    font-family: 'Courier New', monospace;
+    font-size: 20px;
+    line-height: 1.15;
+    color: #7B5B53;
+    z-index: 1;}
+.cont0 .tit03 { position: absolute;
+    left: 910px;
+    top: 517px;
+    width: 667px;
+    height: 23px;
+    font-family: 'Courier New', monospace;
+    font-size: 20px;
+    line-height: 1.15;
+    color: #7B5B53;
+    z-index: 1;}
+.cont0 .tit04 {position: absolute;
+    left: 41px;
+    top: 639px;
+    width: 383px;
+    height: 92px;
+    font-family: 'Courier New', monospace;
+    font-size: 20px;
+    line-height: 1.18;
+    color: #7B5B53;
+    z-index: 1;}
+.cont0 .tit05 { position: absolute;
+    left: 41px;
+    top: 747px;
+    width: 1379px;
+    height: 218px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 175px;
+    font-weight: 400;
+    line-height: 1;
+    color: #3B3737;
+    white-space: nowrap;
+    z-index: 1;}
+.cont0 .tit06 { position: absolute;
+    left: 241px;
+    top: 901px;
+    width: 958px;
+    height: 62px;
+    font-family: 'Courier New', monospace;
+    font-size: 55px;
+    line-height: 1.1;
+    color: #5C5656;
+    text-align: center;
+    z-index: 1;}
+.cont1 { width: 1440px;
+    height: 1024px;
+    position: relative;
+    overflow: hidden;
+    background: #FFF9F6;}
+.cont1 .wrap { width: 1440px;
+    height: 1024px;
+    position: relative;}
+
+.cont1 .wrap ul li img { position: absolute;
+    left: 41px;
+    top: 120px;
+    width: 640px;
+    height: 804px;
+    object-fit: cover;
+    z-index: 0;}
+
+.cont1 .txt1 {position: absolute;
+    left: 46px;
+    top: 33px;
+    width: 237px;
+    height: 86px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 75px;
+    font-weight: 400;
+    line-height: 1;
+    color: #7B5B53;
+    z-index: 1;}
+.cont1 .txt2 { position: absolute;
+    left: 720px;
+    top: 155px;
+    width: 711px;
+    height: 86px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 70px;
+    font-weight: 700;
+    line-height: 1.05;
+    color: #3B3737;
+    z-index: 1;}
+
+.cont1 .txt3 {position: absolute;
+    left: 720px;
+    top: 270px;
+    width: 711px;
+    height: 450px;
+    font-family: 'PyeojinGothic', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.42;
+    color: #504847;
+    z-index: 1;}
+
+.cont1 .txt4 { position: absolute;
+    left: 720px;
+    top: 686px;
+    width: 711px;
+    height: 35px;
+    font-family: 'PyeojinGothic', sans-serif;
+    font-size: 20px;
+    line-height: 1.2;
+    color: #6C6B6B;
+    z-index: 1;}
+
+.cont1 .txt5 { position: absolute;
+    left: 714px;
+    top: 751px;
+    width: 698px;
+    height: 208px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.28;
+    color: #A74000;
+    z-index: 1;}
+
+.cont2 {width: 1440px;
+    height: 1024px;
+    position: relative;
+    overflow: hidden;
+    background: #eee;}
+
+.cont2 ul {width: 1440px;
+    height: 3072px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: margin-top 2s ease;}
+
+.cont2 ul li {width: 1440px;
+    height: 1024px;
+    position: relative;}
+
+.cont2 ul li img {
+    display: block;
+    width: 1440px;
+    height: 1024px;
+    object-fit: cover;
+}
+.cont3 { width: 1440px;
+    height: 1024px;
+    position: relative;
+    overflow: hidden;
+    background: #F8ECEB;}
+
+.cont3 .wrap { width: 1440px;
+    height: 1024px;
+    position: relative;}
+.cont3 .wrap ul li:first-child img {position: absolute;
+    left: 0;
+    top: 0;
+    width: 1440px;
+    height: 1024px;
+    z-index: 0;}
+.cont3 .txt1 {position: absolute;
+    left: 1175px;
+    top: 21px;
+    width: 237px;
+    height: 86px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 75px;
+    font-weight: 400;
+    line-height: 1;
+    color: #7B6153;
+    z-index: 1;}
+.cont3 .txt2 {position: absolute;
+    left: 500px;
+    top: 34px;
+    width: 667px;
+    height: 69px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 25px;
+    line-height: 1.2;
+    white-space: pre-line;
+    color: #7B5B53;
+    z-index: 1;}
+.cont3 .txt3 {position: absolute;
+    left: 53px;
+    top: 586px;
+    width: 667px;
+    height: 102px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 25px;
+    line-height: 1.2;
+    white-space: pre-line;
+    color: #7B5B53;
+    z-index: 1;}
+.cont3 .txt4 { position: absolute;
+    left: 50px;
+    top: 822px;
+    width: 667px;
+    height: 261px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 25px;
+    line-height: 1.2;
+    white-space: pre-line;
+    color: #7B5B53;
+    z-index: 1;}
+.cont3 .txt5 {position: absolute;
+    left: 1100px;
+    top: 881px;
+    width: 667px;
+    height: 120px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 25px;
+    line-height: 1.2;
+    white-space: pre-line;
+    color: #7B5B53;
+    z-index: 1;}

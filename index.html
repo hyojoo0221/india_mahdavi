@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India mahdavi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="font.css">
+    <link rel="icon" type="img/png" href="img/favicon.png">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="india mahdavi">
+    <meta property="og:description" content="india mahdavi - here Color Meets Imagination">
+    <meta property="og:image" content="img/ogimg.png">
+</head>
+<body>
+   <header>
+        <nav>
+            <ul>
+                <a href="#link0"><li>HOME</li></a>
+                <li class="bar">|</li>
+                <a href="#link1"><li>ABOUT</li></a>
+                <li class="bar">|</li>
+                <a href="#link2"><li>WORK</li></a>
+                <li class="bar">|</li>
+                <a href="#link3"><li>VALUE</li></a>
+            </ul>
+        </nav>
+    </header>
+    <section>
+    <div class="cont0" id="link0">
+        <ul>
+            <li class="s1"></li>
+        </ul>
+        <div class="wrap">
+            <ul>
+                <li>
+                    <img src="img/home.png" alt="India Mahdavi">
+                </li>
+            </ul>
+            <div class="tit01">ARCHITECT & DESIGNER</div>
+            <div class="tit02">Paris, France · Established her studio in 2000</div>
+            <div class="tit03">Interior · Furniture · Objects · Scenography</div>
+            <div class="tit04">Her work transforms everyday spaces<br>into expressive, joyful,<br>and unforgettable experiences.</div>
+            <div class="tit05">INDIA MAHDAVI</div>
+            <div class="tit06">Where Color Meets Imagination</div>
+        </div>
+    </div>
+    <div class="cont1" id="link1">
+    <div class="wrap">
+        <ul>
+            <li>
+                <img src="img/mahdavi.png" alt="India Mahdavi">
+            </li>
+            <li class="txt1">
+                ABOUT
+            </li>
+            <li class="txt2">
+                INDIA MAHDAVI
+            </li>
+            <li class="txt3">
+                인디아 마다비는 프랑스 파리에서 활동하는 건축가이자 디자이너로 2000년 자신의 디자인 스튜디오를 설립한 이후 건축과 인테리어, 가구, 제품 및 공간 연출 등 다양한 분야에서 독창적인 디자인을 선보였다.
+그녀는 대담한 색채 조합과 부드러운 곡선과 기하학적인 형태를 활용하여 공간에 생동감과 개성을 더하는 것으로 잘 알려져 있다. 특히 선명하고 다채로운 색상을 조화롭게 사용하며 기존의 정형화된 공간 디자인에서 벗어나 자신만의 독특한 감각을 표현했다. 
+그녀는 색과 형태를 통해 공간이 사람에게 전달하는 감정과 경험을 중요하게 생각하며 현대 인테리어 디자인에 새로운 가능성을 제시하고 있다.
+대표적인 작업으로는 런던의 The Gallery at Sketch가 있으며 핑크색을 중심으로 공간 전체를 하나의 예술 작품처럼 구성하여 세계적인 주목을 받았다. 
+            </li>
+            <li class="txt4">
+                [출처] The New Yorker – India Mahdavi, Virtuoso of Color
+            </li>
+            <li class="txt5">
+                "I chose Paris because Paris chose me,
+                and because it is one of the last capitals
+                in the world where culture is fully integrated
+                into the city, where one can still wander from
+                the Left Bank to the Right Bank, and where
+                the present has not destroyed the past, the history."
+            </li>
+        </ul>
+    </div>
+</div>
+<div class="cont2" id="link2">
+    <ul>
+        <li class="s1">
+            <img src="img/rebus.png">
+        </li>
+        <li class="s2">
+            <img src="img/sketch.png">
+        </li>
+        <li class="s3">
+            <img src="img/Beverly_HilIS.png">
+        </li>
+    </ul>
+</div><div class="cont3" id="link3">
+    <div class="wrap">
+        <ul>
+            <li>
+                <img src="img/collage.png" alt="India Mahdavi VALUE 이미지">
+            </li>
+            <li class="txt1">
+                VALUE
+            </li>
+            <li class="txt2">
+                COLOR
+                Color brings life
+                to every space.
+            </li>
+            <li class="txt3">
+                PLAYFULNESS
+                Design should
+                never be boring.
+            </li>
+            <li class="txt4">
+                EMOTION
+                Spaces are made to be felt.
+            </li>
+            <li class="txt5">
+                DIVERSITY
+                Beauty exists
+                in every difference.
+            </li>
+        </ul>
+    </div>
+</div>
+</section>
+  <script>
+  let i = 0;
+  const slideList = document.querySelector('.cont2 ul');
+  function slide() {
+     if (i < 2) {
+        i++;
+    } else {
+        i = 0;
+    }
+    const slideHeight = document.querySelector('.cont2').clientHeight;
+     slideList.style.marginTop = (-slideHeight * i) + 'px';
+    }
+    setInterval(slide, 3000);
+
+</script>
+
+</body>
+</html>
